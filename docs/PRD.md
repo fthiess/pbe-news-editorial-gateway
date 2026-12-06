@@ -89,7 +89,7 @@ None of these is built *into* the Gateway, but each must be possible *through* i
 
 ## 6. Scope and phasing
 
-The Gateway is not part of the Fall 2026 issue (D17). That issue uses two interim, manual workflows that don't touch Ghost's API: Forrest gets alt text by pasting images into Claude Haiku, and canonicalizes names with a small separate tool. Neither depends on the Gateway, and the Gateway doesn't depend on them. They do set the bar: the Gateway has to beat copying and pasting.
+The Gateway is not part of the Fall 2026 issue (D17). That issue uses two interim workflows outside the Gateway. For alt text, a Claude session runs Haiku over every image, Forrest reviews the proposals in a shared sheet, and the seed of the Linter applies them to the drafts through Ghost's Admin API under draft-only guards in its own code (D19). Names are canonicalized with a small separate tool. Neither depends on the Gateway, and the Gateway doesn't depend on them. They do set the bar the Gateway has to beat.
 
 With no build deadline before Fall 2026, the Gateway's earlier split into a Claude-Code-only Phase A and a connector Phase B no longer has a reason to exist, so the MVP is one release, for every Claude client (D17). The order things are built in is a matter for the coding plan.
 
