@@ -14,7 +14,7 @@ Chains run oldest → newest; **bold** marks the current word on a matter; ~~str
 - Consumers: **D2** (Duet, Claude Code, claude.ai web, cloud Routines, the Linter).
 - Scope: **D3** (editorial access, not admin, not the assistant editor).
 - MVP & schedule: D15 (names + alt text define the MVP) → **D17** (on hold until Fall 2026 is published; Spring 2027 target; one MVP for all Claude clients, Phases A and B merged) → **D18** (the Linter's identity and the whole roster join the MVP).
-- Judgment vs. Linter: D14 → D17 → **D18** (alt text stays out of the Linter; the Linter canonicalizes names, leaving unresolved mentions to Claude or Forrest).
+- Judgment vs. Linter: D14 → D17 → **D18** (the Linter canonicalizes names, leaving unresolved mentions to Claude or Forrest) + **D19** (alt text split: the Linter inventories and applies, Claude writes the text; the Fall 2026 run uses the Linter's seed).
 
 ## Identity & authentication
 
